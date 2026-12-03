@@ -63,6 +63,8 @@ public class GameManager : MonoBehaviour
     [SerializeField] private RectTransform budgetAnchor;
     [SerializeField] private RectTransform popularityAnchor;
 
+    [SerializeField] private PresidentNameTooltip presidentNameTooltip;
+
     // Indicadores do país
     private int sovereignty;
     private int budget;
@@ -120,8 +122,15 @@ public class GameManager : MonoBehaviour
         // Exibe gameplay e inicia sua música.
         ShowGamePanel();
 
-        presidentNameText.text =
-            PresidentData.PresidentName;
+        string fullName = PresidentData.PresidentName;
+
+        int maxCharacters = 15;
+
+        presidentNameText.text = fullName.Length > maxCharacters
+            ? fullName.Substring(0, maxCharacters - 3) + "..."
+            : fullName;
+
+        presidentNameTooltip.SetFullName(fullName);
 
         UpdateIndicators();
 
@@ -381,10 +390,12 @@ public class GameManager : MonoBehaviour
             GameAudio.Instance.PlayClick();
         }
 
+        // Remove os popups da partida anterior.
+        ClearStatusPopups();
+
         victoryPanel.SetActive(false);
         defeatPanel.SetActive(false);
 
-        // StartGame troca novamente para a música de gameplay.
         StartGame();
     }
 
@@ -455,5 +466,27 @@ public class GameManager : MonoBehaviour
         popupRect.anchoredPosition = Vector2.zero;
 
         popup.Play(amount);
+    }
+
+    // =========================
+    // LIMPAR STATUS POPUPS
+    // =========================
+
+    private void ClearStatusPopups()
+    {
+        ClearPopupAnchor(sovereigntyAnchor);
+        ClearPopupAnchor(budgetAnchor);
+        ClearPopupAnchor(popularityAnchor);
+    }
+
+    private void ClearPopupAnchor(RectTransform anchor)
+    {
+        if (anchor == null)
+            return;
+
+        for (int i = anchor.childCount - 1; i >= 0; i--)
+        {
+            Destroy(anchor.GetChild(i).gameObject);
+        }
     }
 }
