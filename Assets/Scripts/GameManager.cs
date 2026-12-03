@@ -56,6 +56,13 @@ public class GameManager : MonoBehaviour
     [Header("Crisis Counter")]
     [SerializeField] private TMP_Text crisisCounterText;
 
+    [Header("Status Popups")]
+    [SerializeField] private StatusChangePopup popupPrefab;
+
+    [SerializeField] private RectTransform sovereigntyAnchor;
+    [SerializeField] private RectTransform budgetAnchor;
+    [SerializeField] private RectTransform popularityAnchor;
+
     // Indicadores do país
     private int sovereignty;
     private int budget;
@@ -210,8 +217,27 @@ public class GameManager : MonoBehaviour
             ? crisis.optionA
             : crisis.optionB;
 
+        // Guarda os valores anteriores.
+        int oldSovereignty = sovereignty;
+        int oldBudget = budget;
+        int oldPopularity = popularity;
+
+        // Aplica a decisão.
         ApplyDecision(option);
 
+        // Calcula as alterações efetivamente aplicadas.
+        int sovereigntyChange = sovereignty - oldSovereignty;
+        int budgetChange = budget - oldBudget;
+        int popularityChange = popularity - oldPopularity;
+
+        // Exibe os popups.
+        ShowStatusChanges(
+            sovereigntyChange,
+            budgetChange,
+            popularityChange
+        );
+
+        // Atualiza os indicadores.
         UpdateIndicators();
 
         if (CheckDefeat())
@@ -223,7 +249,6 @@ public class GameManager : MonoBehaviour
 
         ShowCrisis();
     }
-
 
     private void ApplyDecision(CrisisOption option)
     {
@@ -389,5 +414,46 @@ public class GameManager : MonoBehaviour
         {
             GameAudio.Instance.PlayMenuMusic();
         }
+    }
+
+    // =========================
+    // STATUS CHANGE POPUPS
+    // =========================
+
+    private void ShowStatusChanges(
+        int sovereigntyChange,
+        int budgetChange,
+        int popularityChange)
+    {
+        CreatePopup(sovereigntyAnchor, sovereigntyChange);
+        CreatePopup(budgetAnchor, budgetChange);
+        CreatePopup(popularityAnchor, popularityChange);
+    }
+
+    private void CreatePopup(RectTransform anchor, int amount)
+    {
+        if (amount == 0)
+            return;
+
+        if (anchor == null || popupPrefab == null)
+        {
+            Debug.LogWarning(
+                "GameManager: Popup ou Anchor não configurado!"
+            );
+            return;
+        }
+
+        StatusChangePopup popup = Instantiate(
+            popupPrefab,
+            anchor,
+            false
+        );
+
+        RectTransform popupRect =
+            popup.GetComponent<RectTransform>();
+
+        popupRect.anchoredPosition = Vector2.zero;
+
+        popup.Play(amount);
     }
 }
