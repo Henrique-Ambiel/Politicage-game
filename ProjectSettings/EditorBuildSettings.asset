@@ -15,10 +15,10 @@ EditorBuildSettings:
     path: Assets/Scenes/Windows/GameScene.unity
     guid: ab8c43f2cfaeb514f9500c55508722f9
   - enabled: 1
-    path: Assets/Scenes/Android/SplashArtScene 1.unity
+    path: Assets/Scenes/SplashArtScene 1.unity
     guid: 556277c062cdafe43a649768839de715
   - enabled: 1
-    path: Assets/Scenes/Android/GameScene 1.unity
+    path: Assets/Scenes/GameScene 1.unity
     guid: 13a024f472ca9ac48a10cfae776374b5
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
