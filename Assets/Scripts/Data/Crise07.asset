@@ -12,17 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4604957904ae8054b9988bf93222dfed, type: 3}
   m_Name: Crise07
   m_EditorClassIdentifier: Assembly-CSharp::CrisisData
-  crisisTitle: "A ind\xFAstria em decl\xEDnio"
-  crisisDescription: "A ind\xFAstria brasileira perde competitividade diante de produtos
-    estrangeiros mais baratos. Empresas nacionais amea\xE7am fechar f\xE1bricas e
-    demitir trabalhadores. O governo precisa decidir como proteger a atividade industrial."
+  crisisTitle: "Risco de Apag\xE3o Nacional"
+  crisisDescription: "Os per\xEDodos de seca reduzem a capacidade de gera\xE7\xE3o
+    hidrel\xE9trica. O risco de aumento nas tarifas e interrup\xE7\xF5es no fornecimento
+    preocupa empresas e fam\xEDlias.\n\nDilema: Investir na infraestrutura nacional
+    aumenta a autonomia energ\xE9tica, mas exige capital. Importar energia pode resolver
+    problemas, mas cria depend\xEAncia. "
   optionA:
-    optionText: Facilitar a entrada de produtos importados
-    sovereigntyChange: -10
-    budgetChange: -10
-    popularityChange: 15
-  optionB:
-    optionText: "Incentivar ind\xFAstria brasileira"
+    optionText: "Investir em energia renov\xE1vel e armazenamento nacional"
     sovereigntyChange: 10
-    budgetChange: -10
-    popularityChange: -10
+    budgetChange: -9
+    popularityChange: 7
+  optionB:
+    optionText: Importar energia e ampliar contratos com fornecedores estrangeiros
+    sovereigntyChange: -8
+    budgetChange: 5
+    popularityChange: 5

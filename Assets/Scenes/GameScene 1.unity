@@ -298,7 +298,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 382, y: 246}
+  m_AnchoredPosition: {x: 382, y: 276}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &48770056
@@ -395,7 +395,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -242.07153, y: 0, z: -254.01746, w: 0}
+  m_margin: {x: -259.6701, y: 0, z: -254.01746, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -4778,7 +4778,7 @@ MonoBehaviour:
   sfxSource: {fileID: 945983105}
   menuMusic: {fileID: 8300000, guid: ab9c75c26be11ca4285227ce3661a1f5, type: 3}
   gameplayMusic: {fileID: 8300000, guid: f3ce6dfbb2b29fb4aa7e8ce153d7ea51, type: 3}
-  buttonClick: {fileID: 8300000, guid: 2a77192f821c5284b80b7b78fb26b5a4, type: 3}
+  buttonClick: {fileID: 8300000, guid: 0e3983e33f50ae540a3196f586f1efe0, type: 3}
   gameplayButtonClick: {fileID: 8300000, guid: 561fda95b98c50546b351c6c36921210, type: 3}
   victorySound: {fileID: 8300000, guid: 0a4b5eef2bbf1924ebc4a7befff3f36d, type: 3}
   defeatSound: {fileID: 8300000, guid: 3f7546f65c96d4c469a98eb52414006e, type: 3}
@@ -11643,7 +11643,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -64.14722, y: 0, z: -64.14734, w: 0}
+  m_margin: {x: -146.4336, y: 0, z: -142.69421, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

@@ -12,18 +12,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4604957904ae8054b9988bf93222dfed, type: 3}
   m_Name: Crise03
   m_EditorClassIdentifier: Assembly-CSharp::CrisisData
-  crisisTitle: "O acordo tecnol\xF3gico"
-  crisisDescription: "Uma empresa estrangeira oferece tecnologia avan\xE7ada para
-    modernizar os sistemas do governo. O acordo promete resultados r\xE1pidos, mas
-    pode tornar o pa\xEDs dependente de servi\xE7os e infraestrutura controlados
-    no exterior."
+  crisisTitle: "Crise na Forma\xE7\xE3o dos Jovens"
+  crisisDescription: "Os resultados educacionais est\xE3o preocupantes e a desigualdade
+    no acesso \xE0 educa\xE7\xE3o de qualidade aumenta a press\xE3o por mudan\xE7as
+    no ensino p\xFAblico.\n\nDilema: Fortalecer a educa\xE7\xE3o p\xFAblica exige
+    investimento pesado, garantindo a moderniza\xE7\xE3o das escolas. Por outro lado,
+    fazer parceria com institutos privados evitar\xE1 esse gasto imediato, mas n\xE3o
+    agradar\xE1 a todos os estudantes. "
   optionA:
-    optionText: Aceitar o acordo estrangeiro
-    sovereigntyChange: -15
-    budgetChange: 10
-    popularityChange: -15
+    optionText: "Ampliar a participa\xE7\xE3o de institui\xE7\xF5es privadas"
+    sovereigntyChange: -5
+    budgetChange: 5
+    popularityChange: -8
   optionB:
-    optionText: Desenvolver tecnologia nacional
-    sovereigntyChange: 10
-    budgetChange: -10
-    popularityChange: -5
+    optionText: "Criar um programa nacional de valoriza\xE7\xE3o dos professores
+      e das escolas"
+    sovereigntyChange: 5
+    budgetChange: -9
+    popularityChange: 10

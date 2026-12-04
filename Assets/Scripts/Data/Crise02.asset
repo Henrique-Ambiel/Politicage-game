@@ -12,17 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4604957904ae8054b9988bf93222dfed, type: 3}
   m_Name: Crise02
   m_EditorClassIdentifier: Assembly-CSharp::CrisisData
-  crisisTitle: "A seca energ\xE9tica"
-  crisisDescription: "Uma seca prolongada reduz a produ\xE7\xE3o das hidrel\xE9tricas.
-    O risco de apag\xF5es amea\xE7a a ind\xFAstria e o abastecimento das cidades.
-    O governo precisa garantir energia antes que a crise se agrave."
+  crisisTitle: "Avan\xE7o do Crime Organizado"
+  crisisDescription: "Fac\xE7\xF5es criminosas ampliam seu dom\xEDnio em diferentes
+    regi\xF5es do pa\xEDs. Os governadores est\xE3o pressionando por apoio e recursos.\n\nDilema:
+    Fortalecer a estrutura nacional vai exigir muito investimento e te trazer uma
+    soberania maior, equanto adquirir tecnologia estrangeira pode criar depend\xEAncia. "
   optionA:
-    optionText: "Importar energia dos pa\xEDses vizinhos"
-    sovereigntyChange: -5
-    budgetChange: -10
-    popularityChange: 10
+    optionText: "Criar uma for\xE7a-tarefa nacional de seguran\xE7a"
+    sovereigntyChange: 8
+    budgetChange: -8
+    popularityChange: 7
   optionB:
-    optionText: "Investir em produ\xE7\xE3o nacional"
-    sovereigntyChange: 10
-    budgetChange: -5
-    popularityChange: 5
+    optionText: Aumentar o investimento em tecnologia estrangeira
+    sovereigntyChange: -7
+    budgetChange: -3
+    popularityChange: 4

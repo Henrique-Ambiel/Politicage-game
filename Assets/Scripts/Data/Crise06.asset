@@ -12,17 +12,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4604957904ae8054b9988bf93222dfed, type: 3}
   m_Name: Crise06
   m_EditorClassIdentifier: Assembly-CSharp::CrisisData
-  crisisTitle: O colapso da infraestrutura
-  crisisDescription: "Rodovias, ferrovias e portos apresentam sinais de deteriora\xE7\xE3o.
-    A falta de manuten\xE7\xE3o encarece o transporte e prejudica a economia. O governo
-    precisa decidir como financiar uma recupera\xE7\xE3o urgente."
+  crisisTitle: "Press\xE3o Internacional sobre a Amaz\xF4nia"
+  crisisDescription: "O aumento do desmatamento e das queimadas gera cobran\xE7as
+    internacionais. Pa\xEDses estrangeiros amea\xE7am rever acordos comerciais caso
+    o Brasil n\xE3o apresente resultados ambientais.\n\nDilema: Proteger o meio ambiente
+    fortalece a imagem internacional do Brasil, mas exige investimentos. O financiamento
+    externo oferece recursos, por\xE9m pode limitar a autonomia sobre determinadas
+    pol\xEDticas. "
   optionA:
-    optionText: "Firmar empr\xE9stimo externo"
-    sovereigntyChange: -10
-    budgetChange: 15
-    popularityChange: -15
+    optionText: "Refor\xE7ar a fiscaliza\xE7\xE3o ambiental"
+    sovereigntyChange: 8
+    budgetChange: -7
+    popularityChange: 6
   optionB:
-    optionText: "Constru\xE7\xE3o nacional"
-    sovereigntyChange: 10
-    budgetChange: 5
-    popularityChange: -5
+    optionText: Aceitar financiamento internacional
+    sovereigntyChange: -8
+    budgetChange: 10
+    popularityChange: -8

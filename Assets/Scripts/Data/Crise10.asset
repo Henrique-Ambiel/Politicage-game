@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4604957904ae8054b9988bf93222dfed, type: 3}
+  m_Name: Crise10
+  m_EditorClassIdentifier: Assembly-CSharp::CrisisData
+  crisisTitle: "Crise entre os Tr\xEAs Poderes"
+  crisisDescription: "Uma s\xE9rie de decis\xF5es controversas gera conflitos entre
+    Executivo, Legislativo e Judici\xE1rio. A popula\xE7\xE3o questiona a estabilidade
+    das institui\xE7\xF5es e a transpar\xEAncia do governo.\n\nDilema: Fortalecer
+    as institui\xE7\xF5es mant\xE9m a democracia, mas tornam as decis\xF5es mais
+    custosas, enquanto concentrar poder pode facilitar decis\xF5es, mas comprometer
+    a estabilidade do pa\xEDs. "
+  optionA:
+    optionText: "Defender a independ\xEAncia dos poderes"
+    sovereigntyChange: 10
+    budgetChange: -5
+    popularityChange: 8
+  optionB:
+    optionText: "Concentrar decis\xF5es no Executivo "
+    sovereigntyChange: -12
+    budgetChange: -7
+    popularityChange: -15

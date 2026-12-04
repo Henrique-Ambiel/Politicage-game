@@ -12,18 +12,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4604957904ae8054b9988bf93222dfed, type: 3}
   m_Name: Crise01
   m_EditorClassIdentifier: Assembly-CSharp::CrisisData
-  crisisTitle: "A depend\xEAncia de semicondutores"
-  crisisDescription: "O Brasil enfrenta uma escassez de semicondutores, componentes
-    essenciais para a ind\xFAstria e para os sistemas de comunica\xE7\xE3o. Uma pot\xEAncia
-    estrangeira oferece financiamento e acesso imediato \xE0 tecnologia, mas exige
-    maior influ\xEAncia sobre o setor."
+  crisisTitle: Crise no SUS
+  crisisDescription: "Os hospitais est\xE3o sofrendo com superlota\xE7\xE3o, falta
+    de profissionais e demora no atendimento. A popula\xE7\xE3o exige uma resposta
+    imediata do governo para resolver essa situa\xE7\xE3o.\n\nDilema: Investir no
+    SUS garantir\xE1 acesso a mais pessoas, por\xE9m exige mais recursos, enquanto
+    as parcerias podem aliviar a demanda, mas v\xE3o aumentar sua depend\xEAncia
+    de prestadores externos. "
   optionA:
-    optionText: Aceitar o financiamento estrangeiro
-    sovereigntyChange: -10
-    budgetChange: 15
-    popularityChange: -10
+    optionText: 'Ampliar investimentos no SUS e contratar profissionais '
+    sovereigntyChange: 4
+    budgetChange: -10
+    popularityChange: 12
   optionB:
-    optionText: "Investir em produ\xE7\xE3o nacional"
-    sovereigntyChange: 15
-    budgetChange: -15
-    popularityChange: 5
+    optionText: 'Firmar parcerias com hospitais privadosas filas '
+    sovereigntyChange: -4
+    budgetChange: 5
+    popularityChange: -8

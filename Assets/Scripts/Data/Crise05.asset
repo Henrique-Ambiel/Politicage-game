@@ -12,18 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4604957904ae8054b9988bf93222dfed, type: 3}
   m_Name: Crise05
   m_EditorClassIdentifier: Assembly-CSharp::CrisisData
-  crisisTitle: "O ataque cibern\xE9tico"
-  crisisDescription: "Um ataque cibern\xE9tico compromete sistemas p\xFAblicos e
-    amea\xE7a informa\xE7\xF5es estrat\xE9gicas. Especialistas estrangeiros oferecem
-    uma solu\xE7\xE3o imediata, enquanto t\xE9cnicos brasileiros defendem a cria\xE7\xE3o
-    de uma infraestrutura pr\xF3pria."
+  crisisTitle: "D\xEDvida P\xFAblica e Gastos Governamentais"
+  crisisDescription: "O aumento das despesas p\xFAblicas e a press\xE3o sobre as
+    contas do governo levantam preocupa\xE7\xF5es sobre a d\xEDvida p\xFAblica e
+    a capacidade de financiar pol\xEDticas sociais.\n\nDilema: O ajuste fiscal pode
+    melhorar as contas p\xFAblicas, mas gera grande insatisfa\xE7\xE3o. Preservar
+    os investimentos sociais beneficia a popula\xE7\xE3o, mas pressiona o or\xE7amento. "
   optionA:
-    optionText: Contratar empresa estrangeira
-    sovereigntyChange: -15
-    budgetChange: -5
-    popularityChange: 5
-  optionB:
-    optionText: Criar sistema nacional
-    sovereigntyChange: 10
+    optionText: "Manter os investimentos sociais e buscar novas fontes de arrecada\xE7\xE3o"
+    sovereigntyChange: 2
     budgetChange: -10
-    popularityChange: -15
+    popularityChange: 10
+  optionB:
+    optionText: Cortar gastos e revisar programas governamentais
+    sovereigntyChange: 2
+    budgetChange: 12
+    popularityChange: -10

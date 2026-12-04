@@ -12,18 +12,20 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4604957904ae8054b9988bf93222dfed, type: 3}
   m_Name: Crise08
   m_EditorClassIdentifier: Assembly-CSharp::CrisisData
-  crisisTitle: "O controle da informa\xE7\xE3o"
-  crisisDescription: "Uma plataforma estrangeira concentra grande parte da comunica\xE7\xE3o
-    digital do pa\xEDs. O governo teme que informa\xE7\xF5es estrat\xE9gicas fiquem
-    vulner\xE1veis a interesses externos. Uma alternativa nacional exige investimento
-    e mudan\xE7as que podem gerar resist\xEAncia."
+  crisisTitle: Crise no Esporte Nacional
+  crisisDescription: "A falta de infraestrutura esportiva e de incentivo aos atletas
+    de base gera cr\xEDticas. Nesse tempo, o governo recebe propostas para financiar
+    grandes eventos esportivos internacionais.\n\nDilema: Investir na base esportiva
+    proporciona benef\xEDcios sociais duradouros, enquanto grandes eventos podem
+    movimentar a economia e gerar visibilidade internacional. "
   optionA:
-    optionText: Manter a plataforma estrangeira
-    sovereigntyChange: -15
-    budgetChange: 10
-    popularityChange: 5
+    optionText: Financiar grandes eventos internacionais para atrair investimentos
+      e turismo
+    sovereigntyChange: -3
+    budgetChange: 8
+    popularityChange: -4
   optionB:
-    optionText: Desenvolver uma plataforma nacional
-    sovereigntyChange: 10
-    budgetChange: -5
-    popularityChange: 5
+    optionText: "Criar centros esportivos p\xFAblicos e programas de incentivo"
+    sovereigntyChange: 3
+    budgetChange: -7
+    popularityChange: 10

@@ -12,17 +12,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4604957904ae8054b9988bf93222dfed, type: 3}
   m_Name: Crise04
   m_EditorClassIdentifier: Assembly-CSharp::CrisisData
-  crisisTitle: "O pre\xE7o dos alimentos"
-  crisisDescription: "O pre\xE7o dos alimentos dispara ap\xF3s uma quebra na produ\xE7\xE3o
-    agr\xEDcola. Fam\xEDlias enfrentam dificuldades para comprar produtos b\xE1sicos,
-    enquanto produtores nacionais pedem apoio para recuperar suas atividades."
+  crisisTitle: "Depend\xEAncia Digital Internacional"
+  crisisDescription: "O governo precisa modernizar seus sistemas digitais e ampliar
+    o uso de tecnologias inovadoras. Entretanto, grande parte da infraestrutura tecnol\xF3gica
+    depende de empresas estrangeiras.\n\nDilema: Desenvolver tecnologia pr\xF3pria
+    garante independ\xEAncia, mas \xE9 caro, enquanto contratar empresas internacionais
+    economizar\xE1 no or\xE7amento, mas aumenta a depend\xEAncia. "
   optionA:
-    optionText: Importar alimentos
-    sovereigntyChange: -5
-    budgetChange: -10
-    popularityChange: 5
+    optionText: 'Contratar grandes empresas internacionais '
+    sovereigntyChange: -10
+    budgetChange: 6
+    popularityChange: 3
   optionB:
-    optionText: "Apoiar produ\xE7\xE3o nacional"
-    sovereigntyChange: 5
-    budgetChange: -15
-    popularityChange: -5
+    optionText: Investir em tecnologia nacional e centros de pesquisa
+    sovereigntyChange: 12
+    budgetChange: -10
+    popularityChange: 3

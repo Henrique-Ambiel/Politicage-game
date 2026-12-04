@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4604957904ae8054b9988bf93222dfed, type: 3}
+  m_Name: Crise09
+  m_EditorClassIdentifier: Assembly-CSharp::CrisisData
+  crisisTitle: Conflito entre Grupos Religiosos
+  crisisDescription: "Uma proposta legislativa envolvendo quest\xF5es religiosas
+    provoca manifesta\xE7\xF5es e conflitos entre diferentes grupos da sociedade.
+    O governo precisa decidir como conduzir o debate.\n\nDilema: Preservar a neutralidade
+    do Estado o mant\xE9m soberano com resist\xEAncia de alguns grupos, enquanto
+    privilegiar uma corrente religiosa pode aprofundar divis\xF5es sociais. "
+  optionA:
+    optionText: Garantir a laicidade do Estado
+    sovereigntyChange: 5
+    budgetChange: -2
+    popularityChange: 9
+  optionB:
+    optionText: "Priorizar as reivindica\xE7\xF5es do grupo religioso"
+    sovereigntyChange: 6
+    budgetChange: 3
+    popularityChange: -8
