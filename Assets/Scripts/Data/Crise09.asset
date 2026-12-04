@@ -25,6 +25,6 @@ MonoBehaviour:
     popularityChange: 9
   optionB:
     optionText: "Priorizar as reivindica\xE7\xF5es do grupo religioso"
-    sovereigntyChange: 6
+    sovereigntyChange: -6
     budgetChange: 3
     popularityChange: -8

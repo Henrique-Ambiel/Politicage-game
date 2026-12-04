@@ -27,4 +27,4 @@ MonoBehaviour:
     optionText: Importar energia e ampliar contratos com fornecedores estrangeiros
     sovereigntyChange: -8
     budgetChange: 5
-    popularityChange: 5
+    popularityChange: -5

@@ -20,6 +20,16 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TMP_Text budgetText;
     [SerializeField] private TMP_Text popularityText;
 
+    [Header("Victory Statistics")]
+    [SerializeField] private TMP_Text victorySovereigntyText;
+    [SerializeField] private TMP_Text victoryBudgetText;
+    [SerializeField] private TMP_Text victoryPopularityText;
+
+    [Header("Defeat Statistics")]
+    [SerializeField] private TMP_Text defeatSovereigntyText;
+    [SerializeField] private TMP_Text defeatBudgetText;
+    [SerializeField] private TMP_Text defeatPopularityText;
+
     [Header("Crisis UI")]
     [SerializeField] private TMP_Text crisisTitleText;
     [SerializeField] private TMP_Text crisisDescriptionText;
@@ -96,7 +106,7 @@ public class GameManager : MonoBehaviour
     {
         sovereignty = 50;
         budget = 60;
-        popularity = 60;
+        popularity = 40;
 
         currentCrisisIndex = 0;
         decisionResolved = false;
@@ -290,8 +300,8 @@ public class GameManager : MonoBehaviour
         if (sovereignty <= 0)
         {
             ShowDefeatEnding(
-                "Perda da soberania",
-                "O Brasil perdeu o controle de suas decisões."
+                "Perda da Soberania!",
+                "O Brasil perdeu o controle de suas decisões permitindo que outras nações avançassem e tomasse conta do país. Reinicie para tentar conquistar um novo final para essa história do Brasil!"
             );
 
             return true;
@@ -300,8 +310,8 @@ public class GameManager : MonoBehaviour
         if (budget <= 0)
         {
             ShowDefeatEnding(
-                "Colapso financeiro",
-                "O orçamento chegou a zero e o governo entrou em colapso."
+                "Colapso Financeiro",
+                "O orçamento chegou a zero e o governo entrou em colapso financeiro, acabando com os serviços essenciais e a economia. Reinicie para tentar conquistar um novo final para essa história do Brasil!"
             );
 
             return true;
@@ -310,8 +320,8 @@ public class GameManager : MonoBehaviour
         if (popularity <= 0)
         {
             ShowDefeatEnding(
-                "Revolta popular",
-                "A população perdeu a confiança no presidente."
+                "Revolta Popular",
+                "A população perdeu a confiança em você e após uma onda severa de protestos, você foi destituído do cargo e uma crise institucional foi instaurada. Reinicie para tentar conquistar um novo final para essa história do Brasil!"
             );
 
             return true;
@@ -339,16 +349,18 @@ public class GameManager : MonoBehaviour
         victoryPanel.SetActive(true);
         defeatPanel.SetActive(false);
 
-        victoryTitleText.text = "Mandato concluído";
+        victoryTitleText.text = "Mandato concluído!";
 
         victoryDescriptionText.text =
-            "Você superou todas as crises e concluiu seu mandato.";
+            "Você superou todas as crises e concluiu seu mandato como presidente do Brasil! Reinicie para tentar conquistar um novo final com números melhores em sua gestão!";
 
         // Toca apenas o efeito sonoro de vitória.
         if (GameAudio.Instance != null)
         {
             GameAudio.Instance.PlayVictory();
         }
+
+        UpdateEndingStatistics();
     }
 
     // =========================
@@ -377,6 +389,8 @@ public class GameManager : MonoBehaviour
         {
             GameAudio.Instance.PlayDefeat();
         }
+
+        UpdateEndingStatistics();
     }
 
     // =========================
@@ -488,5 +502,22 @@ public class GameManager : MonoBehaviour
         {
             Destroy(anchor.GetChild(i).gameObject);
         }
+    }
+
+    // =========================
+    // ATUALIZAR ESTATÍSTICAS FINAIS
+    // =========================
+
+    private void UpdateEndingStatistics()
+    {
+        // Estatísticas de vitória.
+        victorySovereigntyText.text = sovereignty.ToString();
+        victoryBudgetText.text = budget.ToString();
+        victoryPopularityText.text = popularity.ToString();
+
+        // Estatísticas de derrota.
+        defeatSovereigntyText.text = sovereignty.ToString();
+        defeatBudgetText.text = budget.ToString();
+        defeatPopularityText.text = popularity.ToString();
     }
 }
