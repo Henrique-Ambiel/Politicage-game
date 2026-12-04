@@ -439,6 +439,8 @@ public class GameManager : MonoBehaviour
         {
             GameAudio.Instance.PlayMenuMusic();
         }
+
+        ClearStatusPopups();
     }
 
     // =========================
